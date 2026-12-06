@@ -4,6 +4,8 @@
 
 ### GM Quickref
 
+[Index](index.md)
+
 [[Descriptions]]
 
 [[Characters]]

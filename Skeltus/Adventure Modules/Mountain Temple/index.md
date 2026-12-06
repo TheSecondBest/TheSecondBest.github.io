@@ -88,7 +88,8 @@ Regardless, once on the ground, Bogogo and Gus teleport down beside them in a sh
 
 <br>
 
-### [Adventure Intro](Skeltus/Adventure%20Modules/Mountain%20Temple/Intro.md)
+### [Adventure Intro](Intro.md)
+### [Reference](reference.md)
 
 <br>
 
