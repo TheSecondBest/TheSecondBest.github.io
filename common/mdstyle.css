@@ -4,7 +4,7 @@
 /* emulate obsidian dark mode */
 
 body, html {
-  background-color: #1c1c1c;
+  background-color: grey;
   background-size: 100vw 100vh;
   background-repeat: no-repeat;
   background-position: center top;
@@ -99,6 +99,16 @@ a {
 
 hr {
 	width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  background: #1c1c1c;
+
+  box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
+  padding-bottom: 12rem;
+  margin: 0 16%;
 }
 
 .tab {
