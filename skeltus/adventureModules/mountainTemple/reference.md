@@ -26,25 +26,25 @@
 
 ### Locations
 
-[The Bridge](bridge.md)
+[The Bridge](locations/bridge.md)
 
-[Boney Crossroads](boneyCrossroads.md)
+[Boney Crossroads](locations/boneyCrossroads.md)
 
-[Temple of Besht](templeOfBesht.md)
+[Temple of Besht](locations/templeOfBesht.md)
 
-[Crags](crags.md)
+[Crags](locations/crags.md)
 
-[Tallwoods](tallwoods.md)
+[Tallwoods](locations/tallwoods.md)
 
-[Valley Lake](valleyLake.md)
+[Valley Lake](locations/valleyLake.md)
 
-[Oldwood](oldwood.md)
+[Oldwood](locations/oldwood.md)
 
-[Valley Roads](valleyRoads.md)
+[Valley Roads](locations/valleyRoads.md)
 
-[Marsh](marsh.md)
+[Marsh](locations/marsh.md)
 
-[Underlake Citadel](underlakeCitadel.md)
+[Underlake Citadel](locations/underlakeCitadel.md)
 
 
 <br>

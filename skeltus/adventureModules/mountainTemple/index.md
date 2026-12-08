@@ -2,7 +2,7 @@
 
 <br>
 
-![Mountain Valley Map](mountainValley.jpg)
+![Mountain Valley Map](assets/mountainValley.jpg)
 
 1. The Marsh
 2. Northern Pass
