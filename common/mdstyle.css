@@ -101,8 +101,6 @@ hr {
 }
 
 .row {
-  display: flex;
-  flex-wrap: wrap;
   background: #1c1c1c;
 
   box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
