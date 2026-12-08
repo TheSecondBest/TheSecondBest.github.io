@@ -2,7 +2,7 @@
 
 <br>
 
-![Mountain Valley Map](mountainValley.jpg)
+![Mountain Valley Map](assets/maps/mountainValley.jpg)
 
 <br>
 
