@@ -13,13 +13,11 @@ body, html {
   color: #dadada;
   font-family: IBM Plex, sans;
   font-size: 1rem;
-  padding-left: 1rem;
-  padding-right: 1rem;
   padding-bottom: 3rem;
-  margin: 0 auto;
+  margin: 0;
 }
 
-/* tablet */
+/* tablet 
 @media (min-width: 768px) {
   body {
     padding-left: 2rem;
@@ -28,13 +26,14 @@ body, html {
   }
 }
 
-/* desktop */
+/* desktop 
 @media (min-width: 1024px) {
   body {
 	padding: 3rem;
 	max-width: 48rem;
   }
 }
+*/
 
 @font-face {
   font-family: "IBM Plex";
@@ -107,8 +106,11 @@ hr {
   background: #1c1c1c;
 
   box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
+  padding-left: 2rem;
+  padding-right: 2rem;
   padding-bottom: 12rem;
-  margin: 0 16%;
+  max-width: 48rem;
+  margin: 0 auto;
 }
 
 .tab {
