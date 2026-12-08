@@ -81,11 +81,15 @@ p {
 
 
 
-/* new classes */
+/* others and classes */
 
 
 a {
 	color: #0a6600;
+}
+
+hr {
+	width: 100%;
 }
 
 .tab {
