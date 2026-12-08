@@ -68,6 +68,10 @@ p {
 /* new classes */
 
 
+a {
+	color: #0a6600;
+}
+
 .tab {
 	padding-left: 3rem;
 }
