@@ -40,11 +40,11 @@ Eventually, they reach another door into the mountain face.
 
 <br>
 
-[Characters](characters.md)
+[Characters](../characters.md)
 
-[Quests](quests.md)
+[Quests](../quests.md)
 
-[Items](items.md)
+[Items](../items.md)
 
 <br>
 
@@ -59,7 +59,7 @@ ___
 
 <br>
 
-![Temple of Besht Map](../assets/templeOfBesht.png)
+![Temple of Besht Map](../assets/maps/templeOfBesht.png)
 
 <br>
 
