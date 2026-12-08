@@ -6,7 +6,7 @@ description: norobot
 url: "https://github.io"
 baseurl: ""
 
-theme: null
+# theme: null
 
 markdown: kramdown
 highlighter: rouge
