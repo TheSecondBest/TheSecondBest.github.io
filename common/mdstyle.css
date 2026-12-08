@@ -31,6 +31,7 @@ body, html {
 /* desktop */
 @media (min-width: 1024px) {
   body {
+	padding: 3rem;
 	max-width: 48rem;
   }
 }
