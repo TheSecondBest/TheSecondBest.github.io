@@ -1,63 +1,262 @@
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #79257e;
-  padding: 0;
-  margin: 0;
+
+
+
+
+
+        /* Variables */
+
+/*
+  bgMain = main container, button hover text;
+  bgHead = nav;
+  bgBox = boxes, subtn hover;
+  accentMain = button text, subtn hover text;
+  accentBar = bars, box borders, button hover;
+  txtMain = contrast backGroundMain;
+  txtSub = opposite contrast textMain;
+  mono = math/mono classes;
+
+
+*/
+
+
+
+        /* altered Grey, green/gold accents */
+:root, [data-theme="main"] {
+  --backGroundMain: hsl(0, 0%, 11%);
+  --backGroundBody: hsl(82.5, 55%, 16%);
+  --backGroundBox: hsl(0, 0%, 16%);
+  --backGroundButton: var(--backGroundBody);
+  --backGroundButtonSub:  var(--textLink);
+  --backGroundHead: var(--backGroundBox);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(47.11, 55%, 55.29%);
+  --accentBar: hsl(0, 0%, 25.1%);
+  --textMain: hsl(0, 0%, 85%);
+  --textSub: hsl(0, 0%, 0%);
+  --textLink: hsl(82.5, 55%, 25.1%);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
 }
 
-header2 {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #79257e;
-  padding: 0;
-  margin: 0 16%;
+
+        /* Amber, red/green/white accents */
+[data-theme="xmas"] {
+  --backGroundMain: hsl(35.14, 90%, 72%);
+  --backGroundBody: hsl(12.37, 66%, 20%);
+  --backGroundBox: hsl(41.5, 53%, 40%);
+  --backGroundButton: hsl(82.5, 100%, 25.1%);
+  --backGroundButtonSub: hsl(12.37, 66%, 50%);
+  --backGroundHead: hsl(36.73, 40%, 24%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(0, 0%, 90%);
+  --accentBar: hsl(82.5, 100%, 7%);
+  --textMain: hsl(0, 0%, 0%);
+  --textSub: hsl(0, 0%, 90%);
+  --textLink: hsl(12.37, 66%, 20%);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
 }
+
+        /* Green, red/gold accents */
+[data-theme="xmasdark"] {
+  --backGroundMain: hsl(124.29, 23.33%, 23.33%);
+  --backGroundBody: hsl(356.76, 70%, 21%);
+  --backGroundBox: var(--backGroundBody);
+  --backGroundButton:  hsl(41.54, 55%, 86%);
+  --backGroundButtonSub: hsl(82.5, 100%, 25.1%);
+  --backGroundHead: hsl(40, 53%, 55%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(358, 80%, 39.5%);
+  --accentBar: var(--backGroundHead);
+  --textMain: hsl(41.54, 55%, 86%);
+  --textSub: hsl(0, 0%, 0%);
+  --textLink: var(--accentMain);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
+}
+
+
+
+/*
+
+        Green, gold accent
+:root {
+  --backGroundMain: hsl(82.5, 100%, 7%);
+  --backGroundBody: hsl(82.5, 100%, 9.8%);
+  --backGroundBox: var(--backGroundBody);
+  --backGroundButton:  var(--backGroundMain);
+  --backGroundButtonSub: var(--accentBar);
+  --backGroundHead: hsl(82.5, 100%, 12.55%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(47.11, 100%, 55.29%);
+  --accentBar: hsl(82.5, 100%, 25.1%);
+  --textMain: hsl(0, 0%, 85%);
+  --textSub: hsl(0, 0%, 0%);
+  --textLink: var(--accentMain);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
+}
+
+        Grey, green accent
+:root {
+  --backGroundMain: hsl(0, 0%, 7%);
+  --backGroundBody: hsl(82.5, 100%, 9.8%);
+  --backGroundBox: hsl(0, 0%, 9.8%);
+  --backGroundButton: hsl(82.5, 100%, 7%);
+  --backGroundButtonSub:  var(--accentMain);
+  --backGroundHead: hsl(0, 0%, 12.55%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(82.5, 100%, 25.1%);
+  --accentBar: hsl(0, 0%, 25.1%);
+  --textMain: hsl(0, 0%, 85%);
+  --textSub: hsl(0, 0%, 0%);
+  --textLink: var(--accentMain);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
+}
+
+        Grey, green/gold accents
+:root {
+  --backGroundMain: hsl(0, 0%, 7%);
+  --backGroundBody: hsl(82.5, 100%, 9.8%);
+  --backGroundBox: hsl(0, 0%, 9.8%);
+  --backGroundButton: var(--backGroundBody);
+  --backGroundButtonSub:  var(--textLink);
+  --backGroundHead: hsl(0, 0%, 12.55%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(47.11, 100%, 55.29%);
+  --accentBar: hsl(0, 0%, 25.1%);
+  --textMain: hsl(0, 0%, 85%);
+  --textSub: hsl(0, 0%, 0%);
+  --textLink: hsl(82.5, 100%, 25.1%);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
+}
+
+        Peach, blue accents
+:root {
+  --backGroundMain: hsl(32.46, 62.89%, 81%);
+  --backGroundBody: hsl(32.46, 62.89%, 75%);
+  --backGroundBox: var(--backGroundBody);
+  --backGroundButton: var(--backGroundBody);
+  --backGroundButtonSub:  var(--textLink);
+  --backGroundHead: hsl(32.46, 62.89%, 70%);
+  --backGroundFoot: hsla(0, 0%, 11%, 0.6);
+  --accentMain: hsl(212.46, 62.89%, 19%);
+  --accentBar: var(--accentMain);
+  --textMain: hsl(0, 0%, 0%);
+  --textSub: hsl(0, 0%, 85%);
+  --textLink: hsl(212.46, 62.89%, 20%);
+  --fontSans: IBM Plex;
+  --fontMono: IBM Plex Mono;
+}
+
+
+*/
+
+
+
+
+
+        /* Main Containers */
+
+header {
+  background-color: var(--backGroundHead);
+  padding: .25rem;
+  margin: 0;
+  flex-basis: 100%;
+}
+
 
 body, html {
-  background-color: #4791D1;
-  background-image: url(background.png);
-  background-size: 100vw 100vh;
-  background-repeat: no-repeat;
-  background-position: center top;
-  background-attachment: fixed;
-
-  color: #000;
-  font-family: IBM Plex, sans;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: start;
+  background-color: var(--backGroundBody);
+  color: var(--textMain);
+  font-family: var(--fontSans);
   font-size: 1rem;
   padding-bottom: 3rem;
   margin: 0;
+  flex-basis: 100%;
 }
 
 footer {
-  background-color: rgba(169, 199, 236, 0.6);
-  opacity: 0.6;
+  background-color: var(--backGroundFoot);
   width: 100%;
   position: fixed;
   align-items: left;
+  padding-left: 1rem;
   bottom: 0;
 }
-
-@media screen and (max-width: 900px) {
-  .nav {display: none;}
-  .row {flex-direction: column;}
+footer p {
+  margin-bottom: 0;
 }
 
-@media screen and (min-width: 901px) {
-  .navm {display: none;}
+/* tablet
+@media (min-width: 768px) {
+  body {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 3rem;
+  }
+}
+
+/* desktop
+@media (min-width: 1024px) {
+  body {
+	padding: 3rem;
+	max-width: 48rem;
+  }
+}
+*/
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--backGroundMain);
+  box-shadow: 0rem .75rem 1.25rem 0rem rgba(0, 0, 0, 0.2);
+  padding-top: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 12rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  flex-basis: 100%;
+}
+
+/* DEPRECATE */
+.main {
+  background: var(--backGroundMain);
+  box-shadow: 0rem .75rem 1.25rem 0rem rgba(0, 0, 0, 0.2);
+  padding-top: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 12rem;
+  max-width: 48rem;
+  margin: 0 auto;
 }
 
 
 
 
 
-		/* Text */
+        /* Text */
 
 @font-face {
   font-family: Nimar;
-  src: url(Nimar.ttf);
+  src: url(/assets/fonts/Nimar.ttf);
+}
+
+@font-face {
+  font-family: IBM Plex;
+  src: url(/assets/fonts/IBMPlexSans_Condensed-Regular.ttf);
+}
+
+@font-face {
+  font-family: IBM Plex Mono;
+  src: url(/assets/fonts/IBMPlexMono-Regular.ttf);
 }
 
 h1 {
@@ -65,19 +264,22 @@ h1 {
   font-weight: bold;
   text-align: center;
   margin-bottom: .5rem;
+  flex-basis: 100%;
 }
 
 h2 {
   font-size: 1.25rem;
   text-align: center;
   margin-bottom: .5rem;
+  flex-basis: 100%;
 }
 
 h3 {
   font-weight: bold;
   padding-left: 0;
-  margin-left: 8rem;
+  margin-left: 3rem;
   margin-bottom: .5rem;
+  flex-basis: 100%;
 }
 .center h3 {
     margin-left: 0;
@@ -86,8 +288,9 @@ h3 {
 h4 {
   font-weight: bold;
   padding-left: 0;
-  margin-left: 8rem;
+  margin-left: 3rem;
   margin-bottom: .5rem;
+  flex-basis: 100%;
 }
 .center h4 {
     margin-left: 0;
@@ -97,18 +300,93 @@ h4 {
 
 p {
   margin-bottom: .5rem;
+  margin-top: 0;
+  flex-basis: 100%;
 }
 
-p.l {
+p .sub {
+  color: var(--textSub);
 }
 
-p.n {
+p .nimar {
   font-family: nimar;
 }
 
-pq {
-  font-style: italic;
-  margin: 0 0 .38rem;
+
+
+
+
+		/* Containers and Others */
+
+a {
+	color: var(--textLink);
+}
+a[href]:hover {
+  background-color: var(--textLink);
+  color: var(--textSub);
+}
+a[href]:has(button, img):hover {
+  background-color: transparent;
+  color: transparent;
+}
+a[href]:has(button, img) {
+  color: transparent;
+}
+
+
+hr {
+  width: 100%;
+  margin: 0.6875rem;
+  border: none;
+  border-top: .125rem solid var(--accentBar);
+  flex-basis: 100%;
+}
+
+break {
+  flex-basis: 100%;
+}
+break1 {
+  flex-basis: 100%;
+  margin-top: 1.5rem;
+}
+break2 {
+  flex-basis: 100%;
+  margin-top: 3rem;
+}
+break3 {
+  flex-basis: 100%;
+  margin-top: 4.5rem;
+}
+break5 {
+  flex-basis: 100%;
+  margin-top: 7.5rem;
+}
+break7 {
+  flex-basis: 100%;
+  margin-top: 10.5rem;
+}
+
+.tab {
+  padding-left: 3rem;
+}
+
+box {
+  box-sizing: content-box;
+  background: var(--backGroundBox);
+  position: relative;
+  padding: .5rem;
+  border: .125rem solid var(--accentBar);
+  display: inline-block;
+  box-shadow: 0rem .75rem 1.25rem 0rem hsla(0, 0%, 0%, 0.2);
+  flex-basis: 100%;
+}
+
+.nobo {
+  border: none;
+}
+
+.math {
+  font-family: var(--fontMono);
 }
 
 
@@ -119,41 +397,18 @@ pq {
 
 img {
   width: auto;
-  max-width: 60vw;
+  max-width: 100%;
   height: auto;
-  max-height: 80vh;
+  max-height: 54rem;
   object-fit: cover;
+  flex-basis: 100%;
 }
 
-hr {
-  margin: .3rem;
-  border-top: .2rem solid #79257e;
+.card {
+  height: 40vh;
+  object-fit: contain
 }
 
-.hoverpic {
-  position: relative;
-}
-
-.hoverpic:hover a.fade {
-  opacity: 0;
-  transition: .5s ease;
-}
-
-.overlay {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 100%;
-  width: 100%;
-  opacity: 0;
-  transition: .5s ease;
-}
-
-.hoverpic:hover .overlay {
-  opacity: 1;
-}
 
 
 
@@ -162,55 +417,29 @@ hr {
 		/* Alignment */
 
 .center {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  margin: 0 auto;
 }
 
-.row {
-  display: flex;
-  flex-wrap: wrap;
-  background: #ebf9f9;
-
-  box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
-  padding-bottom: 12rem;
-  margin: 0 16%;
+.end {
+  align: end;
 }
 
-.row2 {
-  display: flex;
-  flex-wrap: wrap;
-  background: #f6eee3;
-
-  box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
-  padding-bottom: 12rem;
-  margin: 0 16%;
+.start {
+  align: start;
 }
 
-
-.column {
-  padding: 0 2vw;
+.just {
+  align: justify;
 }
 
-.column.three {
-  flex: 20%;
+.middle {
+  place-items: center;
 }
-
-.column.two {
-  flex: 34%;
-}
-
-.column.one {
-  flex: 66%;
-}
-
-.column img {
-  max-width: 100%;
-  max-height: 60vh;
-}
-
-.column p {
-  margin: 0 3vw;
-}
-
 
 
 
@@ -218,73 +447,35 @@ hr {
 		/* Button */
 
 button {
-  display: inline-block;
-  background-color: DimGrey;
-  color: GhostWhite;
+  display: inline;
+  background-color: var(--backGroundButton);
+  color: var(--accentMain);
   text-align: center;
   font-size: 1.25rem;
-  padding: .75rem 1.75rem;
+  padding: .25rem 1rem;
+  margin-right: .25rem;
+  box-shadow: 0rem 0rem 1.25rem 0rem hsla(0, 0%, 0%, 0.2);
   text-decoration: none;
+  border: none;
 }
 
 button:hover {
-  background-color: Gray;
-  color: GhostWhite;
+  background-color: var(--accentBar);
+  color: var(--backGroundMain);
   cursor: pointer;
 }
 
-button.w {
-  background-color: GhostWhite;
-  color: DimGrey;
+.subtn {
+  background-color: var(--backGroundButtonSub);
+  color: var(--textSub);
 }
 
-button.w:hover {
-  background-color: Gainsboro;
-  color: DimGrey;  
+.subtn:hover {
+  background-color: var(--backGroundBox);
+  color: var(--accentMain);
   cursor: pointer;
 }
 
-.infobtn {
-  background-color: DimGrey;
-  color: GhostWhite;
-  text-align: center;
-  font-size: 1.25rem;
-  padding: .75rem 1.75rem;
-  text-decoration: none;
-}
-
-.infobtn:hover, .infobtn:focus {
-  background-color: Grey;
-  color: GhostWhite;
-}
-
-.infodown {
-  position: relative;
-  display: inline-block;
-}
-
-.infodown-content {
-  background-color: GhostWhite;
-  color: DimGrey;
-  padding: .75rem 1.75rem;
-  min-width: 10rem;
-  text-decoration:none;
-  box-shadow: 0rem .75rem 1.5rem 0rem rgba(0,0,0,0.2), 0rem .375rem 1rem 0rem rgba(0,0,0,0.3);
-  display: none;
-  position: relative;
-  text-align: center;
-  z-index: 1;
-  box-sizing: content-box;  
-  border: solid;
-  max-width: 70vw;
-}
-
-.infodown-content a {
-  display: block;
-  padding: .75rem 1.75rem;
-}
-
-.show {display: block;}
 
 
 
@@ -292,154 +483,54 @@ button.w:hover {
 
 		/* Lists */
 li {
-  display: block;
+  display: list-item;
+  padding-top: .25rem;
 }
 
-li.right {
-  float: right;
+ul {
+  list-style-type: "\2013   ";
 }
 
-li.dropdown {
-  display: inline-block;
-}
-li a, .dropbtn {
-  display: inline-block;
-  background-color: #79257e;
-  color: #D9BBD0;
-  text-align: center;
-  font-size: 1.25rem;
-  padding: .75rem 1.75rem;
-  text-decoration: none;
+ul ul {
+  list-style-type: "\203A   ";
 }
 
-li a:hover, .dropdown:hover .dropbtn {
-  background-color: #9a2fa2;
-  color: #D9BBD0;
+ul ul ul {
+  list-style-type: "\25CA   ";
+}
+
+ul .null {
+  list-style-type: disc;
 }
 
 ol {
   counter-reset: item;
-  padding-left: 0;
 }
 
-ol li::before {
-  display: inline-block;
-  content: counter(item) ". ";
+ol li {
+  display: block;
+  margin-left: -1rem;
+}
+
+ol li:before {
+  content: counters(item, ".") ". ";
   counter-increment: item;
-  width: 2rem;
-  margin-left: -2rem;
-}
-
-ul.bullet {
-  list-style-type: none;
-  overflow: hidden;
-  padding-top: .375rem;
-  margin-top: 0;
-}
-
-ul.bullet li {
-  display: block;
-  margin: 0 2vw;
-  padding-top: .375rem;
-}
-
-ul.nav {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  background-color: #79257e;
-}
-
-ul.navm {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #79257e;
-  position:relative;
-  float:right;
-}
-
-ul li {
-  display: inline-block;
 }
 
 
 
 
+/*
 
-		/* Nav Classes */
-
-.active {
-  background-color: Gray;
-  color: GhostWhite;
+ol ol {
+  list-style-type: lower-alpha;
 }
 
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: GhostWhite;
-  color: DimGrey;
-  min-width: 10rem;
-  box-shadow: 0rem .5rem 1rem 0rem rgba(0,0,0,0.2);
-  z-index: 1;
+ol ol ol {
+  list-style-type: lower-roman;
 }
 
-.navm li.dropdown div.dropdown-content {
-  left: auto;
-  right: 0;
-}
-
-.dropdown-content a {
-  background-color: GhostWhite;
-  color: DimGrey;
-  padding: .75rem 1.75rem;
-  text-decoration:none;
-  display: block;
-  text-align: center;
-}
-
-.dropdown-content a:hover {
-  background-color: Gainsboro;
-  color: DimGrey;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
-.logo {
-  width: 2.625rem;
-  float: left;
-  margin: .25rem .5rem;
-}
-
-
-
-
-
-		/* Containers */
-
-div.box {
-  box-sizing: content-box;  
-  position: relative;
-  padding: .3125rem;
-  border: solid;
-  display: inline-block;
-  box-shadow: 0rem .75rem 1.125rem 0rem rgba(0, 0, 0, 0.2);
-}
-
-#container{
-  width:31.25rem;
-  height:31.25rem;
-  overflow:hidden;
-}
-
-#slide{
-  width:100%;
-  height:100%;
-  transition: transform .3s;
-}
+*/
 
 
 
