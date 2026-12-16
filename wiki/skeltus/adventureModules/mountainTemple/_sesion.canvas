@@ -1,9 +1,0 @@
-{
-	"nodes":[
-		{"id":"996b6b63c97d3d7f","type":"file","file":"wiki/skeltus/adventureModules/mountainTemple/characters.md","x":-1100,"y":-800,"width":480,"height":460},
-		{"id":"666c1a7fc2d63801","x":-1100,"y":-340,"width":480,"height":440,"type":"file","file":"wiki/skeltus/adventureModules/mountainTemple/items.md"},
-		{"id":"f976ea0572cd7ff0","x":-620,"y":-800,"width":260,"height":460,"type":"file","file":"wiki/skeltus/adventureModules/mountainTemple/clocks.md"},
-		{"id":"f1c051a51ea9317f","x":-620,"y":-340,"width":260,"height":440,"type":"file","file":"wiki/skeltus/adventureModules/mountainTemple/reference.md"}
-	],
-	"edges":[]
-}

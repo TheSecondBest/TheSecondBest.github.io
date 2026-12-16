@@ -14,8 +14,6 @@
   txtMain = contrast backGroundMain;
   txtSub = opposite contrast textMain;
   mono = math/mono classes;
-
-
 */
 
 
@@ -158,15 +156,15 @@
 
 
 
-        /* Main Containers */
+        /* Main and Media */
 
 header {
   background-color: var(--backGroundHead);
   padding: .25rem;
   margin: 0;
   flex-basis: 100%;
+  text-align: center;
 }
-
 
 body, html {
   display: flex;
@@ -194,6 +192,23 @@ footer p {
   margin-bottom: 0;
 }
 
+@media print {
+  header, nav, footer, aside, .no-print {
+    display: none !important;
+  }
+
+  div, box, img, a {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #000;
+  }
+}
 /* tablet
 @media (min-width: 768px) {
   body {
@@ -237,6 +252,8 @@ main {
   max-width: 48rem;
   margin: 0 auto;
 }
+
+
 
 
 
@@ -312,27 +329,17 @@ p .nimar {
   font-family: nimar;
 }
 
-
-
-
-
-		/* Containers and Others */
-
-a {
-	color: var(--textLink);
-}
-a[href]:hover {
-  background-color: var(--textLink);
-  color: var(--textSub);
-}
-a[href]:has(button, img):hover {
-  background-color: transparent;
-  color: transparent;
-}
-a[href]:has(button, img) {
-  color: transparent;
+.tab {
+  padding-left: 3rem;
 }
 
+
+
+
+
+
+
+		/* Breaks and Boxes */
 
 hr {
   width: 100%;
@@ -366,9 +373,7 @@ break7 {
   margin-top: 10.5rem;
 }
 
-.tab {
-  padding-left: 3rem;
-}
+
 
 box {
   box-sizing: content-box;
@@ -393,6 +398,53 @@ box {
 
 
 
+
+
+        /* Links and Previews */
+a {
+	color: var(--textLink);
+}
+a[href]:hover {
+  background-color: var(--textLink);
+  color: var(--textSub);
+}
+a[href]:has(button, img):hover {
+  background-color: transparent;
+  color: transparent;
+}
+a[href]:has(button, img) {
+  color: transparent;
+}
+
+.embed {
+  position: relative;
+  margin-left: 2rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+a.embedded {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(100%, 0%);
+    background: hsla(0,0%,0%,.2);
+    color: hsla(0,0%,100%,.6);
+    padding: 0 .25rem;
+    cursor: pointer;
+    text-decoration:none;
+    font-size: 1.5rem;
+}
+
+
+
+
+
+
+
+
+
+
 		/* Image */
 
 img {
@@ -408,6 +460,7 @@ img {
   height: 40vh;
   object-fit: contain
 }
+
 
 
 
@@ -440,6 +493,9 @@ img {
 .middle {
   place-items: center;
 }
+
+
+
 
 
 
@@ -481,6 +537,7 @@ button:hover {
 
 
 
+
 		/* Lists */
 li {
   display: list-item;
@@ -516,8 +573,6 @@ ol li:before {
   content: counters(item, ".") ". ";
   counter-increment: item;
 }
-
-
 
 
 /*
